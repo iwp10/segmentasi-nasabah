@@ -631,6 +631,6 @@ pg = st.navigation(pages)
 
 with st.sidebar:
     st.divider()
-    st.caption("Tugas Machine Learning - Kelompok 3  \nInformatika, Universitas Pamulang")
+    st.caption("Tugas Machine Learning - Kelompok 2  \nInformatika, Universitas Pamulang")
 
 pg.run()
